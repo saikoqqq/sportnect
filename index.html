@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e1012">
+  <meta name="description" content="Sportnects — поиск любительских игр по уровню, метро и времени.">
+  <title>Sportnects</title>
+  <link rel="stylesheet" href="styles.css?v=5">
+  <!-- Demo mode -->
+  <script type="module" src="app.js?v=6"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="top-inner">
+      <button id="notifications" class="notification-button" type="button" data-action="notices" aria-label="Уведомления" hidden></button>
+      <button class="brand" type="button" data-route="find" aria-label="Sportnects — найти игру">Sportnects</button>
+      <button id="account" class="account" type="button" data-action="accounts" aria-label="Мой профиль" hidden></button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Меню Sportnects"></aside>
+    <main id="main" tabindex="-1"></main>
+  </div>
+  <nav class="tabbar" id="tabbar" aria-label="Основные разделы"></nav>
+  <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript>Для работы Sportnects включи JavaScript.</noscript>
+</body>
+</html>
